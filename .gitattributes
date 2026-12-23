@@ -1,0 +1,6 @@
+*.pdf binary
+*.azw3 binary
+*.epub binary
+*.jpg binary
+*.md text eol=lf
+*.txt text eol=lf
