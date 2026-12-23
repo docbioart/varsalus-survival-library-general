@@ -613,6 +613,16 @@ Expand a book to see its source titles, publishers or hosts, and links. This lis
 
 </details>
 
+## License
+
+The material Varsalus prepared for this edition is released under the [MIT License](LICENSE). That covers the General Edition text, navigation, cover artwork, household worksheets and map layouts.
+
+The MIT License does not cover material that belongs to others:
+
+- **Map data.** The Natural Earth data in both atlases stays in the public domain under [Natural Earth's terms](https://www.naturalearthdata.com/about/terms-of-use/).
+- **Source documents.** The manuals, guides and web pages credited above remain with their publishers under their own terms. This includes the Hesperian Health Guides titles.
+- **Names and marks.** The names and logos of the organizations credited above belong to those organizations.
+
 ## File integrity
 
 From the extracted folder on macOS, run `shasum -a 256 -c SHA256SUMS.txt` to check the books, cover catalog and printable files.
